@@ -17,7 +17,7 @@ A small calculator project written in C++20.
 ## Requirements
 
 - C++20 compiler
-- CMake 4.0+
+- CMake 3.20+
 - CTest
 
 ## Build
